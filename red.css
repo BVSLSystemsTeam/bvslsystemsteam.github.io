@@ -42,8 +42,10 @@ body {
 
 #userDate {
   padding-top: 0.5em;
-  scale: 1.5;
-  box-sizing: border-box;
+  scale: 1.25;
+display: block;
+  margin: 0 auto; /* Centers the whole input box */
+width: 50%;
 }
 .uInput {
   display: grid;
