@@ -43,6 +43,7 @@ body {
 #userDate {
   padding-top: 0.5em;
   scale: 1.5;
+  box-sizing: border-box;
 }
 .uInput {
   display: grid;
